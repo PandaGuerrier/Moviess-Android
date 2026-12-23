@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Julio app</string>
+
+    <!-- Login -->
+    <string name="login_title">Connexion</string>
+    <string name="login_subtitle">On t\'envoie un lien de connexion par mail.</string>
+    <string name="login_email_hint">Adresse mail</string>
+    <string name="login_email_invalid">Adresse mail invalide</string>
+    <string name="login_send">Recevoir le lien</string>
+    <string name="login_check_email">Vérifie ta boîte mail : ouvre le lien reçu à %1$s sur ce téléphone.</string>
+    <string name="login_change_email">Changer d\'adresse</string>
+    <string name="login_link_invalid">Ce lien n\'est plus valide, redemande-en un.</string>
+    <string name="login_welcome">Connecté en tant que %1$s</string>
+    <string name="login_logout">Se déconnecter</string>
+
+    <!-- Home -->
+
+    <string name="home_title">Salut !</string>
+
+    <!-- Swipe -->
+    <string name="home_open_swipe">Swiper des films</string>
+    <string name="swipe_like">❤️</string>
+    <string name="swipe_skip">✖️</string>
+    <string name="swipe_undo">↺</string>
+    <string name="swipe_empty">Plus de cartes 🎬</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Palette Moviess (src/constants/theme.ts). Version sombre : values-night/colors.xml -->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="text">#000000</color>
+    <color name="text_secondary">#60646C</color>
+    <color name="background">#FFFFFF</color>
+    <color name="background_element">#F0F0F3</color>
+    <color name="background_selected">#E0E1E6</color>
+    <color name="danger">#E5484D</color>
+    <color name="danger_subtle">#FEEBEC</color>
+    <color name="success">#30A46C</color>
+    <color name="warning">#F76B15</color>
+
+    <!-- Accent violet : identique dans les deux thèmes -->
+    <color name="accent">#8B5CF6</color>
+    <color name="accent_light">#C4B5FD</color>
+    <color name="accent_wash">#6D28D9</color>
+</resources>

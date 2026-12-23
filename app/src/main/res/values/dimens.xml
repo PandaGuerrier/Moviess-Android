@@ -1,0 +1,14 @@
+<resources>
+    <dimen name="fab_margin">16dp</dimen>
+
+    <!-- Espacements Moviess (Spacing) -->
+    <dimen name="space_1">4dp</dimen>
+    <dimen name="space_2">8dp</dimen>
+    <dimen name="space_3">16dp</dimen>
+    <dimen name="space_4">24dp</dimen>
+    <dimen name="space_5">32dp</dimen>
+    <dimen name="space_6">64dp</dimen>
+
+    <dimen name="radius_card">28dp</dimen>
+    <dimen name="radius_field">16dp</dimen>
+</resources>

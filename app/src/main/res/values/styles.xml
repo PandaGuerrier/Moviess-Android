@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Les "components" Moviess, en styles XML. Usage :
+      <Button style="@style/Widget.App.Button.Secondary" ... />
+      <TextView android:textAppearance="@style/TextAppearance.App.Title" ... />
+      <LinearLayout style="@style/Widget.App.Card" ... />
+-->
+<resources>
+
+    <!-- Boutons : pilule, 52dp (Moviess Button variant=primary|secondary|outline|ghost|danger) -->
+    <style name="Widget.App.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="cornerRadius">26dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.App.SmallBold</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.App.Button.Primary">
+        <item name="backgroundTint">@color/text</item>
+        <item name="android:textColor">@color/background</item>
+    </style>
+
+    <style name="Widget.App.Button.Secondary">
+        <item name="backgroundTint">@color/background_element</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+
+    <style name="Widget.App.Button.Accent">
+        <item name="backgroundTint">@color/accent</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Widget.App.Button.Danger">
+        <item name="backgroundTint">@color/danger</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Widget.App.Button.Outline">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="strokeColor">@color/background_selected</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.App.Button.Ghost">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- Taille sm : à combiner en héritant, ex. Widget.App.Button.Secondary.Small -->
+    <style name="Widget.App.Button.Primary.Small">
+        <item name="android:minHeight">36dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.App.Small</item>
+    </style>
+
+    <!-- Champ texte : TextInputLayout + TextInputEditText -->
+    <style name="Widget.App.TextField" parent="Widget.Material3.TextInputLayout.FilledBox">
+        <item name="boxBackgroundColor">@color/background_element</item>
+        <item name="boxStrokeWidth">0dp</item>
+        <item name="boxStrokeWidthFocused">0dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_field</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_field</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_field</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_field</item>
+        <item name="hintTextColor">@color/text_secondary</item>
+        <item name="errorTextColor">@color/danger</item>
+    </style>
+
+    <!-- Carte : fond arrondi -->
+    <style name="Widget.App.Card" parent="">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">@dimen/space_3</item>
+    </style>
+
+    <!-- Badge / chip texte -->
+    <style name="Widget.App.Badge" parent="">
+        <item name="android:background">@drawable/bg_badge</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.App.Small</item>
+    </style>
+
+    <!-- Typo (ThemedText type=title|subtitle|default|small|smallBold) -->
+    <style name="TextAppearance.App.Title" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+
+    <style name="TextAppearance.App.Subtitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+
+    <style name="TextAppearance.App.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+
+    <style name="TextAppearance.App.Small" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.App.SmallBold" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

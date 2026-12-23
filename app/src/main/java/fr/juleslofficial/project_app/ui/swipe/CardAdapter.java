@@ -6,6 +6,8 @@ import android.view.ViewGroup;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.bumptech.glide.Glide;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -41,6 +43,13 @@ public class CardAdapter extends RecyclerView.Adapter<CardAdapter.Holder> {
         holder.binding.title.setText(card.getTitle());
         // Le pitch de l'IA s'il y en a un, sinon le résumé TMDB.
         holder.binding.overview.setText(card.getPitch() != null ? card.getPitch() : card.getOverview());
+
+        // Glide télécharge, met en cache et annule tout seul si la vue est recyclée.
+        // Sans affiche (null), il vide l'ImageView : on voit le fond gris de la carte.
+        Glide.with(holder.binding.poster)
+                .load(card.getPosterUrl())
+                .centerCrop()
+                .into(holder.binding.poster);
     }
 
     @Override

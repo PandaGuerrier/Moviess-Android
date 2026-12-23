@@ -36,6 +36,12 @@ public class Discovery {
     @Nullable public String getPosterPath() { return posterPath; }
     @Nullable public String getPitch() { return pitch; }
 
+    /** URL complète de l'affiche sur le CDN de TMDB (w500 : assez net pour une carte plein écran). */
+    @Nullable
+    public String getPosterUrl() {
+        return posterPath == null ? null : "https://image.tmdb.org/t/p/w500" + posterPath;
+    }
+
     /** Format attendu par le paramètre skip de /deck : "movie:693134". */
     public String key() {
         return mediaType.key() + ":" + tmdbId;

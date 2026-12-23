@@ -57,4 +57,5 @@ dependencies {
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)
     implementation(libs.card.stack.view)
+    implementation(libs.glide)
 }
